@@ -13,6 +13,14 @@ spring:
       enabled: true
     config:
       enabled: false
+  config:
+    import:
+      - "application-test.yml"
+      - "application-qa.yml"
+      - "application-prod.yml"
+
+  profiles:
+    active: "qa"
 
 server:
   port: 8000
@@ -22,3 +30,15 @@ eureka:
       defaultZone: "http://localhost:8761/eureka/"
   instance:
     prefer-ip-address: true
+
+build:
+  version: 1.0.2
+
+customers:
+  message: "Welcome to DigitBank - Customers related local APIs"
+  contactDetails:
+    name: "Amine Khalfaoui - Dev Inginneer 2026"
+    email: "amine.khalfaoui@gmail.com"
+  onCallSupport:
+    - 216 21 123 123
+    - 216 53 145 145

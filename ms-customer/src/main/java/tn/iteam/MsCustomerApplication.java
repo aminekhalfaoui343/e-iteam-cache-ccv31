@@ -3,13 +3,16 @@ package tn.iteam;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
+import tn.iteam.configs.CustomerContactInfo;
 import tn.iteam.entities.Customer;
 import tn.iteam.repositories.CustomerRepository;
 
 import java.util.List;
 
 @SpringBootApplication
+@EnableConfigurationProperties(CustomerContactInfo.class)
 public class MsCustomerApplication {
 
     public static void main(String[] args) {

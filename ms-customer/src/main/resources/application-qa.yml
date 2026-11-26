@@ -1,0 +1,16 @@
+build:
+  version: "2.0"
+
+customers:
+  message: "Welcome to DigitBank - Customers related QA APIs"
+  contactDetails:
+    name: "Iheb El Ezhari - QA Leader 2025"
+    email: "iheb.elezhari@gmail.com"
+  onCallSupport:
+    - 216 21 123 123
+    - 216 53 145 145
+
+spring:
+  config:
+    activate:
+      on-profile: "qa"

@@ -1,0 +1,16 @@
+build:
+  version: "3.0"
+
+customers:
+  message: "Welcome to DigitBank - Customers related Tested APIs"
+  contactDetails:
+    name: "Mohamed Salah - Tester Inginneer 2025"
+    email: "mohamed.salah@gmail.com"
+  onCallSupport:
+    - 216 21 123 123
+    - 216 53 145 145
+
+spring:
+  config:
+    activate:
+      on-profile: "test"
