@@ -1,3 +1,6 @@
+server:
+  port: 8081
+
 spring:
   application:
     name: "ms-gateway"
@@ -6,36 +9,20 @@ spring:
       enabled: false
     discovery:
       enabled: true
-  security:
-    oauth2:
-      resourceserver:
-        jwt:
-          jwk-set-uri: "http://localhost:7080/realms/master/protocol/openid-connect/certs"
     gateway:
       server:
         webflux:
           routes:
             - id: r1
-              uri:
-                lb://MS-CUSTOMER
-              predicates:
-                - Path=/customers/**
-            - id: r2
-              uri:
-                lb://MS-CUSTOMER
+              uri: lb://MS-CUSTOMER
               predicates:
                 - Path=/customers/**
             - id: r3
-              uri:
-                lb://MS-ACCOUNT
+              uri: lb://MS-ACCOUNT
               predicates:
                 - Path=/accounts/**
-server:
-  port: 8888
-eureka:
-  client:
-    service-url:
-      defaultZone: "http://localhost:8761/eureka/"
-  instance:
-    prefer-ip-address: true
-# static routing
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: "http://localhost:7080/realms/master/protocol/openid-connect/certs"

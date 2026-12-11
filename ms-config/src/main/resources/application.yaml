@@ -7,6 +7,6 @@ spring:
     config:
       server:
         native:
-          search-locations: file:///C://config-properties
+          search-locations: classpath:/config
 server:
   port: 9999
