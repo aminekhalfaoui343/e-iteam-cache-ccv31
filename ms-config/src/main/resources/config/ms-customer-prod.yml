@@ -1,0 +1,10 @@
+build:
+  version: "1.0"
+customers:
+  message: "Welcome to DigitBank - Customers related HOST PROD APIs"
+  contactDetails:
+    name: "Amine Kalfaoui - Product Owner "
+    email: "amine.kalfaoui@gmail.com"
+  onCallSupport:
+    - 216 22 111 323
+    - 216 55 555 555

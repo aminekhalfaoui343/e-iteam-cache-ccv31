@@ -1,0 +1,10 @@
+build:
+  version: "3.0"
+customers:
+  message: "Welcome to DigitBank - Customers related HOST QA APIs"
+  contactDetails:
+    name: "Iheb ELAZHARI - QA Leader"
+    email: "i.ELAZHARI@gmail.com"
+  onCallSupport:
+    - 216 22 222 333
+    - 216 55 222 777

@@ -1,0 +1,10 @@
+build:
+  version: "5.0"
+customers:
+  message: "Welcome to DigitBank - Customers related HOST APIs"
+  contactDetails:
+    name: "Jihen Rhimi - Dev Inginneer 2026"
+    email: "jihen.rhimi@gmail.com"
+  onCallSupport:
+    - 216 21 123 123
+    - 216 53 145 145
