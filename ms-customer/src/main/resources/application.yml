@@ -12,12 +12,9 @@ spring:
     discovery:
       enabled: true
     config:
-      enabled: false
+      enabled: true
   config:
-    import:
-      - "application-test.yml"
-      - "application-qa.yml"
-      - "application-prod.yml"
+    import: optional:configserver:http://localhost:9999/
 
   profiles:
     active: "qa"
