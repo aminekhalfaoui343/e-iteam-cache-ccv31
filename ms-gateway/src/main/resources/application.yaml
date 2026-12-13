@@ -4,6 +4,7 @@ server:
 spring:
   application:
     name: "ms-gateway"
+
   cloud:
     config:
       enabled: false
@@ -21,8 +22,9 @@ spring:
               uri: lb://MS-ACCOUNT
               predicates:
                 - Path=/accounts/**
+
   security:
     oauth2:
       resourceserver:
         jwt:
-          jwk-set-uri: "http://localhost:7080/realms/master/protocol/openid-connect/certs"
+          issuer-uri: "http://localhost:7080/realms/digitbank"
